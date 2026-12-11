@@ -1,0 +1,15 @@
+# StockFlow - Dépendances
+# Installer avec : pip install -r requirements.txt
+# Compatible Python 3.12 à 3.14 (testé sous 3.12)
+
+# Interface graphique (inclus dans Python standard, pas besoin d'installer)
+# tkinter -> déjà inclus dans Python 3.x
+
+# Base de données (inclus dans Python standard)
+# sqlite3 -> déjà inclus dans Python 3.x
+
+# Compilation en exécutable Windows (6.15+ requis pour Python 3.14)
+pyinstaller>=6.15,<7
+
+# Icône de la fenêtre (utilisé par le logiciel ; 12.0+ requis pour Python 3.14)
+pillow>=12.0,<13
